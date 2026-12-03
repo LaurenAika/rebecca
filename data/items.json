@@ -283,5 +283,16 @@
     "url": "",
     "image": "images/banana-berry-yogurt-bake.jpg",
     "source_title": "Vitality Desserts on Facebook (screenshot sent by Telegram)"
+  },
+  {
+    "id": "wealthsimple-travel-security",
+    "type": "note",
+    "title": "Wealthsimple Travel Security Steps",
+    "summary": "Before a trip: ask Wealthsimple support (in-app chat) for a temporary Account Lock / Withdrawal Block with an expiry date for when you're back; turn on Lock outgoing transfers (Profile > Settings > Security > Extra protection); request a crypto withdrawal block if you hold crypto; and add up to five Trusted Places (Security > Trusted places) for extra checks away from home.",
+    "note": "",
+    "date_saved": "2026-12-03",
+    "url": "",
+    "image": "images/wealthsimple-travel-security.jpg",
+    "source_title": "AI answer screenshot sent by Telegram (cites Wealthsimple)"
   }
 ]
