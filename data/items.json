@@ -294,5 +294,19 @@
     "url": "",
     "image": "images/wealthsimple-travel-security.jpg",
     "source_title": "AI answer screenshot sent by Telegram (cites Wealthsimple)"
+  },
+  {
+    "id": "what-mindfulness-misses",
+    "type": "article",
+    "title": "What ‘Mindfulness’ Misses",
+    "summary": "Jennie Rothenberg Gritz argues that modern 'stay present' mindfulness culture can make people feel guilty for drifting, and that letting your mind wander is where many creative breakthroughs come from (adapted from her book The Inward Trip).",
+    "note": "",
+    "date_saved": "2026-12-05",
+    "url": "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/",
+    "image": "images/what-mindfulness-misses.jpg",
+    "source_title": "The Atlantic (Dec 1, 2026)",
+    "filed_from": "telegram",
+    "telegram_update_id": 523793903,
+    "telegram_message_id": 189
   }
 ]
