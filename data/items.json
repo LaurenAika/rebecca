@@ -390,5 +390,19 @@
     "url": "https://socialworkerstoolbox.com/",
     "image": "images/ifs-parts-wheel.jpg",
     "source_title": "SocialWorkersToolbox.com, shared on Facebook by Legacy Place Society"
+  },
+  {
+    "id": "brain-at-2am-meme",
+    "type": "meme",
+    "title": "\"I'm going to bed early\" vs. my brain at 2 am",
+    "summary": "Funny reel: at 2 pm you promise yourself an early night, and at 2 am your brain is a wide-awake fairy creature dancing over the bed.",
+    "note": "",
+    "date_saved": "2026-12-15",
+    "url": "https://www.facebook.com/share/r/1FikXrVWD3/",
+    "image": "images/brain-at-2am-meme.jpg",
+    "source_title": "Reel by Brittany March, shared on Facebook",
+    "filed_from": "telegram",
+    "telegram_update_id": 523793914,
+    "telegram_message_id": 212
   }
 ]
