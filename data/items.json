@@ -404,5 +404,16 @@
     "filed_from": "telegram",
     "telegram_update_id": 523793914,
     "telegram_message_id": 212
+  },
+  {
+    "id": "pcos-renamed-pmos",
+    "type": "article",
+    "title": "PCOS was renamed PMOS in 2026, and 2 billion people took note (New Scientist)",
+    "summary": "Polycystic ovary syndrome has been renamed polyendocrine metabolic ovarian syndrome (PMOS). The name change reached about 2 billion people, the response was overwhelmingly positive, and it's already changing how the condition is taught and managed.",
+    "note": "",
+    "date_saved": "2026-12-15",
+    "url": "https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/",
+    "image": "images/pcos-renamed-pmos.jpg",
+    "source_title": "New Scientist, shared on Facebook"
   }
 ]
