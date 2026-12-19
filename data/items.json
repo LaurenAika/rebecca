@@ -463,5 +463,19 @@
     "filed_from": "telegram",
     "telegram_update_id": 523793924,
     "telegram_message_id": 232
+  },
+  {
+    "id": "chili-mayo-tunacado-seaweed-snacks",
+    "type": "recipe",
+    "title": "Chili Mayo Tunacado With Seaweed Snacks",
+    "summary": "A 5-minute, no-cook snack with 40g protein: canned tuna, half an avocado, mayo, and chili oil mixed in one bowl and scooped up with crispy Korean seaweed sheets.",
+    "note": "",
+    "date_saved": "2026-12-19",
+    "url": "https://allhealthy.com/tunacado/",
+    "image": "images/chili-mayo-tunacado-seaweed-snacks.jpg",
+    "source_title": "AllHealthy (recipe by Yunon)",
+    "filed_from": "telegram",
+    "telegram_update_id": 523793926,
+    "telegram_message_id": 236
   }
 ]
